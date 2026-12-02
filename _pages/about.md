@@ -8,6 +8,22 @@ redirect_from:
 ---
 
 
+Projects and Jobs
+------
+
+Our group invites applications for one postdoctoral position, starting in 2027. Applicants must hold a PhD in nuclear or particle physics by the time of appointment. The starting date can be negotiated.
+
+The candidates with experience in neutrino physics, QED radiative corrections, precision calculations, effective field theories, low-energy electroweak interactions, lepton scattering, hadron phenomenology, chiral perturbation theory, and nuclear structure are encouraged to apply. 
+
+The appointment is initially for two years. Extension to a third year is possible depending on performance, project status, and funding.
+
+The applicants should send/arrange the following documents: curriculum vitae, including list of publications; statement of research interests; three letters of recommendation. Applications received by January 15th, 2027 will receive full consideration. The position will remain open until filled.
+
+The position will remain open until filled. Applications are accepted via [Email](mailto:tomalak@itp.ac.cn).
+
+If you are highly motivated-bachelor/master/PhD student, or postdoc and seeking for opportunities to continue research, please do not hesitate to contact me via [Email](mailto:tomalak@itp.ac.cn).
+
+
 Special Issue in Journal Universe
 ------
 
