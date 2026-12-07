@@ -146,7 +146,7 @@ My most valuable contributions to nuclear and particle physics have advanced the
 
 [^10]: O. Tomalak (2025). "On radiative corrections to inverse beta decay at low energies". [arXiv:2512.07957](https://arxiv.org/abs/2512.07957), arXiv preprint [arXiv:2512.07957](https://arxiv.org/abs/2512.07957).
 
-[^11]: Yi Chen, O. Tomalak, and B.-S. Zou. "Radiative corrections in neutral-current (anti)neutrino elastic scattering at GeV energies I: Nucleon targets". [arXiv:2607.15050](https://arxiv.org/abs/2607.15050), arXiv preprint [arXiv:2607.15050](https://arxiv.org/abs/2607.15050).
+[^11]: Yi Chen, O. Tomalak, and B.-S. Zou. "Radiative corrections in neutral-current (anti)neutrino elastic scattering at GeV energies I: Nucleon targets". [*JHEP 12 042*](https://link.springer.com/article/10.1007/JHEP12(2026)042), arXiv preprint [arXiv:2607.15050](https://arxiv.org/abs/2607.15050).
 
 [^12]: COHERENT Collaboration (2017). "Observation of Coherent Elastic Neutrino-Nucleus Scattering". [*Science 357 6356, 1123-1126*](https://www.science.org/doi/10.1126/science.aao0990), arXiv preprint [arXiv:1708.01294](https://arxiv.org/abs/1708.01294).
 
