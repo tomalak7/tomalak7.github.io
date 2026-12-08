@@ -11,7 +11,7 @@ redirect_from:
 Projects and Jobs
 ------
 
-Our group invites applications for one postdoctoral position, starting in 2027. Applicants must hold a PhD in nuclear or particle physics by the time of appointment. The starting date can be negotiated.
+Our group invites applications for one or two postdoctoral positions, starting in 2027. Applicants must hold a PhD in nuclear or particle physics by the time of appointment. The starting date can be negotiated.
 
 The candidates with experience in neutrino physics, QED radiative corrections, precision calculations, effective field theories, low-energy electroweak interactions, lepton scattering, hadron phenomenology, chiral perturbation theory, and nuclear structure are encouraged to apply. 
 
